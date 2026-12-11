@@ -1,0 +1,2 @@
+Query refinement
+Searching is iterative. If a query returns too many irrelevant results, add a specific concept. If it returns too few results, remove a restrictive term or add synonyms. Change one part at a time.

@@ -1,0 +1,2 @@
+Boolean search has no ranking
+A Boolean query returns every document that satisfies its logical condition, and all of them are equal. The system has no way to say which matching document is better, so the user must scan the whole set.

@@ -1,0 +1,2 @@
+Normalized term frequency
+Raw term frequency is a count. Dividing the count by the length of the document gives a proportion, which makes short and long documents easier to compare.

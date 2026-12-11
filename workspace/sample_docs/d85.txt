@@ -1,0 +1,2 @@
+Documenting a search
+Record the database, the date, the exact query and the limits so that someone else can repeat the search and get comparable results.

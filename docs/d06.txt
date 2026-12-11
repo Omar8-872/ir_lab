@@ -1,0 +1,2 @@
+Stop words
+Stop words are very common words such as the and of that some systems remove to reduce index size. Removal is not always safe because small words like not can change the meaning of a query.

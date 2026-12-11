@@ -1,0 +1,2 @@
+Stemming
+Stemming cuts word endings with simple rules so that related forms such as connected and connecting share one stem. The stem may not be a real word, but the method is fast.

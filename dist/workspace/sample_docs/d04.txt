@@ -1,0 +1,2 @@
+Document representation
+Document representation decides how each document is described for searching, such as full text, title, abstract or metadata. Metadata like year supports filters while the text supports content matching.

@@ -1,0 +1,2 @@
+Operating system scheduling
+The scheduler of an operating system decides which process runs on the processor next. Good scheduling keeps the computer responsive while many programs are open.

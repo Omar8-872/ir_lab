@@ -1,0 +1,2 @@
+Term frequency saturation
+Seeing a word ten times does not make a document ten times more relevant than seeing it once. Saturation means each extra occurrence adds less to the score, up to a ceiling.

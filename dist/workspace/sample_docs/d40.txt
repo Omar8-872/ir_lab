@@ -1,0 +1,2 @@
+Smaller indexes without stop words
+Dropping very common words such as the, of and is from the index saves storage and speeds up processing. Those words appear in nearly every document, so they rarely help to separate relevant documents from others.

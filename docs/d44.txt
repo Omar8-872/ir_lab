@@ -1,0 +1,2 @@
+Query expansion
+Query expansion adds related words to a query automatically. It is useful when a query returns too few results, because extra terms can match documents that use different wording.

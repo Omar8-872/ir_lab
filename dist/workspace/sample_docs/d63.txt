@@ -1,0 +1,2 @@
+The parameter k1
+The parameter k1 sets how quickly extra occurrences of a term stop helping. A small k1 saturates quickly, while a large k1 lets term frequency keep growing the score.

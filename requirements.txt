@@ -1,0 +1,7 @@
+# Core search engine and the common formats (docx, xlsx, pptx, odt, epub, rtf, html, csv, json, eml, zip) need NOTHING extra.
+# Optional, each one adds a capability (the admin page will show which ones are active):
+pypdf>=4          # PDF text without poppler
+pypdfium2         # renders scanned PDF pages for OCR
+pytesseract       # OCR bridge (also install the Tesseract program + the 'ara' language pack for Arabic)
+Pillow            # image support / OCR
+chardet           # better guess of old text encodings

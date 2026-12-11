@@ -1,0 +1,2 @@
+Cosine similarity
+Cosine similarity measures the angle between a query vector and a document vector using the dot product divided by the product of their lengths. A value near one means the vectors point in a similar direction.

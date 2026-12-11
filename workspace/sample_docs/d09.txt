@@ -1,0 +1,2 @@
+Inverted index
+An inverted index maps each term to a posting list of the documents that contain it. Searching becomes a lookup instead of scanning every document, which is much faster for large collections.

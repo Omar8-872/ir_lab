@@ -1,0 +1,2 @@
+Lists in Python
+A Python list stores an ordered collection of items. You can add items, remove them and loop over the list with a for statement.

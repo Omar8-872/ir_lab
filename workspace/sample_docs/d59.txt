@@ -1,0 +1,2 @@
+Angle between vectors
+Two vectors that point in the same direction have an angle near zero and a cosine near one. Retrieval systems use this angle to measure how close a document is to a query.

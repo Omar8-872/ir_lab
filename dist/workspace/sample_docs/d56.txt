@@ -1,0 +1,2 @@
+Rare words are informative
+A word that appears in only a few documents tells us a lot about those documents. A word that appears everywhere tells us almost nothing, so a good weighting scheme must treat them differently.

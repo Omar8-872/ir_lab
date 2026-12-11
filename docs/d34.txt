@@ -1,0 +1,2 @@
+Structured queries with SQL
+An SQL query returns exactly the rows that satisfy its conditions, for example year equals 2024, and every row either matches or does not. A search query is different: it describes a topic and the system ranks documents by how well they match.

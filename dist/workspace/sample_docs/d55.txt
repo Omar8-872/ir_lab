@@ -1,0 +1,2 @@
+Semantic search with embeddings
+Neural models can map text to dense vectors that capture meaning, so a query can match a document that uses different words. These systems need a trained model and are different from lexical methods.

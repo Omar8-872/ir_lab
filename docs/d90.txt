@@ -1,0 +1,2 @@
+Inverse document frequency in practice
+Implementations of IDF often add smoothing, such as adding one before taking the logarithm, to avoid division by zero and to keep weights positive.

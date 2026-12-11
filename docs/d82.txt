@@ -1,0 +1,2 @@
+Library catalogs
+A library catalog lists the books and other items a library holds and lets users search by title, author, subject or call number.

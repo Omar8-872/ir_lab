@@ -1,0 +1,2 @@
+Choosing a stop word list
+There is no universal list of common words. A list should fit the language and the task, because removing small words from a phrase query or a title search can change what the user meant.

@@ -1,0 +1,2 @@
+Inverse document frequency
+Document frequency is the number of documents containing a term. Inverse document frequency gives a higher weight to rare terms and a lower weight to terms that appear in many documents.

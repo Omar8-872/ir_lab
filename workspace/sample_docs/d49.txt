@@ -1,0 +1,2 @@
+The F1 score
+The F1 score combines two evaluation measures into one number using the harmonic mean, so a system cannot score well by being good at only one of them.

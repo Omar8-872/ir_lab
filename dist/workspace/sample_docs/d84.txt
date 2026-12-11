@@ -1,0 +1,2 @@
+Search alerts
+A search alert sends a message when new records match a saved search, which helps researchers follow a developing topic.

@@ -1,0 +1,2 @@
+Long documents
+A long document naturally contains more words, so it matches more queries by chance. Normalizing by document length corrects this, and four mentions in a short note count for more than four in a long report.

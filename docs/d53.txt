@@ -1,0 +1,2 @@
+Term weights
+In a vector model every term of the vocabulary gets a weight in each document. Weights can be raw counts or TF-IDF values, and the list of weights is the document vector.

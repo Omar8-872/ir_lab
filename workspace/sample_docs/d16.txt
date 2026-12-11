@@ -1,0 +1,2 @@
+The vector space model
+The vector space model represents documents and queries as vectors of term weights over one vocabulary. Comparing the vectors allows partial matches and ranked results.

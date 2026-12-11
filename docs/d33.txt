@@ -1,0 +1,2 @@
+Indexes in relational databases
+A database index, such as a B-tree on a column, speeds up queries that select rows by an exact value. Without an index the database must scan the whole table.

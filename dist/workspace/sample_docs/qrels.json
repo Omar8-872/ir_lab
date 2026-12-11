@@ -1,0 +1,188 @@
+[
+ {
+  "text": "how do search engines find documents quickly",
+  "boolean": "index AND documents",
+  "relevant": [
+   "d09",
+   "d03",
+   "d31"
+  ]
+ },
+ {
+  "text": "difference between database query and search",
+  "boolean": "database AND search",
+  "relevant": [
+   "d02",
+   "d34",
+   "d35"
+  ]
+ },
+ {
+  "text": "reduce words to their root",
+  "boolean": "stemming OR lemmatization",
+  "relevant": [
+   "d07",
+   "d08",
+   "d37",
+   "d38"
+  ]
+ },
+ {
+  "text": "common words removed from index",
+  "boolean": "common AND words",
+  "relevant": [
+   "d06",
+   "d40",
+   "d41"
+  ]
+ },
+ {
+  "text": "joining synonyms and concepts in a query",
+  "boolean": "synonyms AND concepts",
+  "relevant": [
+   "d10",
+   "d11",
+   "d13",
+   "d42",
+   "d43",
+   "d44"
+  ]
+ },
+ {
+  "text": "too few results what to do",
+  "boolean": "few AND results",
+  "relevant": [
+   "d13",
+   "d44",
+   "d46"
+  ]
+ },
+ {
+  "text": "share of retrieved documents that are relevant",
+  "boolean": "retrieved AND relevant",
+  "relevant": [
+   "d14",
+   "d48"
+  ]
+ },
+ {
+  "text": "logical operators without ranking",
+  "boolean": "logical AND ranking",
+  "relevant": [
+   "d15",
+   "d51",
+   "d52"
+  ]
+ },
+ {
+  "text": "documents as vectors of weights",
+  "boolean": "vectors AND weights",
+  "relevant": [
+   "d16",
+   "d19",
+   "d53",
+   "d54"
+  ]
+ },
+ {
+  "text": "word rare across collection gets more weight",
+  "boolean": "rare AND weight",
+  "relevant": [
+   "d18",
+   "d19",
+   "d56",
+   "d57",
+   "d58"
+  ]
+ },
+ {
+  "text": "compare vector angle similarity",
+  "boolean": "angle AND similarity",
+  "relevant": [
+   "d20",
+   "d16",
+   "d59",
+   "d60"
+  ]
+ },
+ {
+  "text": "repeated word diminishing returns and length",
+  "boolean": "length AND normalization",
+  "relevant": [
+   "d21",
+   "d17",
+   "d61",
+   "d62",
+   "d63",
+   "d64",
+   "d89"
+  ]
+ },
+ {
+  "text": "truncation wildcard word endings",
+  "boolean": "truncation OR wildcard",
+  "relevant": [
+   "d23",
+   "d65"
+  ]
+ },
+ {
+  "text": "choose scholarly database for peer reviewed articles",
+  "boolean": "scholarly AND database",
+  "relevant": [
+   "d22",
+   "d67"
+  ]
+ },
+ {
+  "text": "check author credibility and publication date",
+  "boolean": "authority AND currency",
+  "relevant": [
+   "d24",
+   "d70",
+   "d71"
+  ]
+ },
+ {
+  "text": "الفهرس المقلوب والبحث السريع",
+  "boolean": "الفهرس AND المستندات",
+  "relevant": [
+   "d25",
+   "d91"
+  ]
+ },
+ {
+  "text": "ترتيب المستندات حسب تكرار الكلمة وطول المستند",
+  "boolean": "ترتيب AND طول",
+  "relevant": [
+   "d28",
+   "d92",
+   "d93"
+  ]
+ },
+ {
+  "text": "نسبة المستندات ذات الصلة",
+  "boolean": "نسبة AND صلة",
+  "relevant": [
+   "d27",
+   "d94"
+  ]
+ },
+ {
+  "text": "حذف الكلمات الشائعة من الفهرس",
+  "boolean": "الكلمات AND الشائعة",
+  "relevant": [
+   "d96",
+   "d97"
+  ]
+ },
+ {
+  "text": "اختزال الكلمة إلى جذرها",
+  "boolean": "التجذيع OR اللمة",
+  "relevant": [
+   "d29",
+   "d98",
+   "d99"
+  ]
+ }
+]

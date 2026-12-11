@@ -1,0 +1,2 @@
+Why indexes make search fast
+A search engine answers quickly because it builds an index in advance. At query time it looks up each term and combines the posting lists instead of reading every document.

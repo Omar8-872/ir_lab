@@ -1,0 +1,2 @@
+Wildcards in file names
+In an operating system shell a star in a file name pattern stands for any characters, so a pattern like *.txt lists all text files. This is used for managing files, not for searching document text.

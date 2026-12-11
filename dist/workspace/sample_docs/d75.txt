@@ -1,0 +1,2 @@
+Classification in machine learning
+A classifier learns from labeled examples and then predicts the label of a new item. Spam filters are a common example, and the quality of the training data matters a lot.

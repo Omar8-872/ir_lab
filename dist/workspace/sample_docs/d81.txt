@@ -1,0 +1,2 @@
+Web search engines
+A web search engine such as Google or Bing indexes a huge number of public pages and returns ranked results for a query. It is good for broad discovery, but the quality of results varies.

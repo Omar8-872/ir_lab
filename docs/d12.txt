@@ -1,0 +1,2 @@
+Phrase and field searching
+Phrase searching uses quotation marks to find words together in order. Field searching limits a query to a part of the record such as title, author or abstract, giving more focused results.

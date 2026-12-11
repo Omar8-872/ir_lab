@@ -1,0 +1,2 @@
+The logarithm in IDF
+The IDF formula uses a logarithm so that the weight grows slowly as terms become rarer. Rare terms still get more weight than common ones, but extreme values are kept under control.

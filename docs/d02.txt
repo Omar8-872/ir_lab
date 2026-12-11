@@ -1,0 +1,2 @@
+Data retrieval versus information retrieval
+A database query selects records that match exact conditions on structured fields, while a search query looks for documents related to a topic and often ranks them by relevance. The two can be combined in one application.

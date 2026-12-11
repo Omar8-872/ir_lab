@@ -1,0 +1,2 @@
+The document-term matrix
+A document-term matrix has one row per document and one column per vocabulary term. Each cell holds the weight of that term, so every row is a vector that represents a document.

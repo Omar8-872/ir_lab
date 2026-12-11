@@ -1,0 +1,2 @@
+Normalization in relational databases
+Normalizing a relational database splits tables to remove repeated data. This keeps records consistent and makes updates simpler.

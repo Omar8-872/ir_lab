@@ -1,0 +1,2 @@
+Vector length and cosine
+Dividing the dot product by the lengths of both vectors removes the effect of size, so a long document is not scored higher just because its weights are larger.

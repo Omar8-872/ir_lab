@@ -1,0 +1,2 @@
+Precision and recall
+Precision is the share of retrieved documents that are relevant. Recall is the share of all relevant documents that were retrieved. Broad queries tend to raise recall while lowering precision.

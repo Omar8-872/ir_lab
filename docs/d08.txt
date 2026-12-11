@@ -1,0 +1,2 @@
+Lemmatization
+Lemmatization maps a word to its dictionary base form using vocabulary and grammar, for example running becomes run. It is more accurate than stemming but needs more language resources.

@@ -1,0 +1,2 @@
+When there are too many results
+If a search returns thousands of irrelevant records, make the query more specific: add another concept with AND, use an exact phrase, or search only the title field.

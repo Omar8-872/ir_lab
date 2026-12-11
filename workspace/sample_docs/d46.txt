@@ -1,0 +1,2 @@
+Searches with no results
+When a search finds nothing, first check the spelling and the syntax. Then remove one required term or use broader words, since too many required terms can leave no matching record.

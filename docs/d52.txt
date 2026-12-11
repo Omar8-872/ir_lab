@@ -1,0 +1,2 @@
+Exact match with AND, OR and NOT
+Boolean retrieval combines terms with AND, OR and NOT and returns an unordered set of documents. It is precise and predictable, but it does not order results.

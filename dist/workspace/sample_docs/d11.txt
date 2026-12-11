@@ -1,0 +1,2 @@
+Boolean operators in searching
+In database searching, AND joins different concepts and narrows results, OR joins synonyms and broadens them, and NOT excludes a term but may remove useful records. Parentheses show how terms are grouped.

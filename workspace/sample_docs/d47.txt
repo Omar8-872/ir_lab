@@ -1,0 +1,2 @@
+Recall
+Recall measures how many of the relevant documents in the collection the system managed to find. A system that returns everything has perfect recall but is not useful.

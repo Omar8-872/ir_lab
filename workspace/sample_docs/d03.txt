@@ -1,0 +1,2 @@
+Components of an IR system
+A basic IR system has a document collection, document processing, an index, query processing and matching, and a results stage. The index lets the system find candidate documents efficiently without reading every file.

@@ -1,0 +1,2 @@
+Relevance and ranking are different
+A relevant document answers the information need. Ranking is only the order in which the system shows documents, and a top result is not always relevant.

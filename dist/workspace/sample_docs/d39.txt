@@ -1,0 +1,2 @@
+Case folding and accents
+Case folding converts all letters to lowercase so that Search and search are the same term. Some systems also remove accents. These steps make matching more consistent.

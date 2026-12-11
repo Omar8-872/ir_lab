@@ -1,0 +1,2 @@
+Saving and exporting records
+Many databases let users save records and export citations in formats such as RIS, BibTeX or CSV for reference-management software.

@@ -1,0 +1,2 @@
+Computer networks
+A network connects computers so they can exchange data. Routers forward packets between networks, and protocols such as TCP make the transfer reliable.

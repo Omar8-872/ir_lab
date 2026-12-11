@@ -1,0 +1,2 @@
+Search engine evaluation
+To compare systems, researchers use a test collection with queries and relevance judgments. Each system is run on the same queries and scored with the same measures.

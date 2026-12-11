@@ -1,0 +1,2 @@
+Why ranking matters
+When thousands of documents match a query, users read only the first few. Ranking places the most useful results near the top so people can find answers without opening every page.

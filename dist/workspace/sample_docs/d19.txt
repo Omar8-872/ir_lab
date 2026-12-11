@@ -1,0 +1,2 @@
+TF-IDF weighting
+TF-IDF multiplies term frequency by inverse document frequency. A term gets a high weight when it is frequent in one document but rare in the collection, which makes it a good discriminator.

@@ -1,0 +1,2 @@
+Stemming errors
+A stemmer can make two kinds of mistakes. Over-stemming joins unrelated words under one stem, while under-stemming leaves related forms with different stems. Rules for English cannot cover every irregular word.

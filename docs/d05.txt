@@ -1,0 +1,2 @@
+Tokenization
+Tokenization splits text into tokens, usually words. A system must decide how to handle punctuation, hyphens, numbers and apostrophes, and the rules depend on the language.

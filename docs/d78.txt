@@ -1,0 +1,2 @@
+Encryption basics
+Encryption turns readable data into an unreadable form that only a key holder can reverse. It protects stored files and data sent over a network.

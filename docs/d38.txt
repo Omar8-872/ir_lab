@@ -1,0 +1,2 @@
+The Porter stemmer
+The Porter algorithm removes suffixes in several rule-based steps to reduce a word to its root, so that connection, connected and connecting become connect. It is simple and fast.

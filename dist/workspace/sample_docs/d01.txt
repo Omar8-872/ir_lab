@@ -1,0 +1,2 @@
+Information retrieval
+Information retrieval is the process of finding useful documents in a large collection. A system receives a query, looks for relevant documents and may rank them from most to least relevant.

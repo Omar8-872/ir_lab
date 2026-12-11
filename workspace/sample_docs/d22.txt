@@ -1,0 +1,2 @@
+Selecting an information source
+A web search engine suits broad discovery, while a scholarly database such as Scopus or IEEE Xplore suits peer-reviewed articles. A library catalog describes holdings and a repository holds theses and reports.

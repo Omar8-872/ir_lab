@@ -1,0 +1,2 @@
+Text search inside databases
+Many databases now include full-text search, so the line between database queries and search queries is not strict. The difference is the main task: exact conditions on fields or relevance to a topic.

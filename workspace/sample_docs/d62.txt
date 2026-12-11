@@ -1,0 +1,2 @@
+The parameter b
+The parameter b controls how strongly document length changes the score. With b equal to zero length is ignored, and with b equal to one the full length correction is applied.

@@ -1,0 +1,14 @@
+[
+ {
+  "path": "C:\\Users\\Lenovo\\Downloads\\ir_lab_fixed\\ir_lab\\dist\\workspace\\sample_docs",
+  "recursive": true,
+  "exclude": [],
+  "label": "Sample documents"
+ },
+ {
+  "path": "C:\\Users\\Lenovo\\Documents\\New folder",
+  "recursive": true,
+  "exclude": [],
+  "label": ""
+ }
+]

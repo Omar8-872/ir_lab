@@ -1,0 +1,2 @@
+Combining concepts
+A research question has several concepts. Join the alternative terms of one concept with OR, then join the concept groups with AND, and use parentheses so the logic is clear.

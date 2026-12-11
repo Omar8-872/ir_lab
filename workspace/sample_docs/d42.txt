@@ -1,0 +1,2 @@
+Synonyms in queries
+Different authors use different words for the same idea, so searching one term can miss useful documents. Adding synonyms with OR gives better coverage of a concept.

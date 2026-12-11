@@ -1,0 +1,2 @@
+Low weight for common terms
+Terms found in most documents receive a low inverse document frequency and contribute little to the score. A rare term in a query receives a high weight and dominates the ranking.

@@ -1,0 +1,2 @@
+Prefix search
+Prefix search finds every word that starts with the typed letters, which is what truncation does in a database. It is useful for words with many endings, such as comput* for computer, computing and computation.

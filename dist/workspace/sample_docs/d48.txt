@@ -1,0 +1,2 @@
+Precision at k
+Precision at k looks only at the first k results and reports how many of them are relevant. It matches how people read results, since most users never go beyond the first page.

@@ -1,0 +1,2 @@
+Truncation and wildcards
+Truncation retrieves different endings of a word root, for example manage* finds manager and management. A wildcard replaces one character. Symbols differ between databases, so check the search guide.

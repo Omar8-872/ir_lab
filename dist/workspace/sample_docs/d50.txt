@@ -1,0 +1,2 @@
+Mean average precision
+Average precision rewards a ranked list that puts relevant documents early. Taking the mean over many queries gives MAP, a standard measure for comparing ranked retrieval systems.

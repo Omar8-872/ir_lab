@@ -1,0 +1,2 @@
+Term frequency
+Term frequency counts how often a term occurs in a document. Normalized term frequency divides the count by document length so that long documents are not favored only because they contain more words.

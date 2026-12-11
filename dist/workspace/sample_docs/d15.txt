@@ -1,0 +1,2 @@
+The Boolean retrieval model
+The Boolean model tests logical conditions on terms, so a document either matches or does not. It gives clear, precise control but does not rank matching documents by degree of relevance.
